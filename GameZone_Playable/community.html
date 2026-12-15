@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Meet the GameZone gaming community, discover player spotlights, explore community events and share your gaming interests.">
+  <title>GameZone Gaming Community | Meet Players & Events</title><link rel="stylesheet" href="css/style.css">
+  <meta name="theme-color" content="#100b1b">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GameZone">
+  <meta property="og:title" content="GameZone Gaming Community | Meet Players & Events">
+  <meta property="og:description" content="Meet the GameZone gaming community, discover player spotlights, explore community events and share your gaming interests.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="GameZone Gaming Community | Meet Players & Events">
+  <meta name="twitter:description" content="Meet the GameZone gaming community, discover player spotlights, explore community events and share your gaming interests.">
+  <!-- Replace your-domain.com with your real deployed domain before publishing. -->
+  <link rel="canonical" href="https://your-domain.com/community.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <script src="js/backend-config.js"></script><script src="js/portal.js" defer></script>
+  <script src="js/enhancements.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "GameZone", "description": "Meet the GameZone gaming community, discover player spotlights, explore community events and share your gaming interests.", "url": "https://your-domain.com/"}</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header"><a class="logo" href="index.html"><span class="logo-mark">G</span> GAME<span>ZONE</span></a><nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="games.html">Games</a><a class="active" href="community.html">Community</a><a href="news.html">News</a><a href="about.html">About</a></nav><a class="header-button" href="community.html">Join Community ↗</a></header>
+<main id="main-content">
+  <section class="page-hero"><p class="eyebrow">MORE THAN A GAME</p><h1>MEET YOUR <span>SQUAD</span></h1><p>Connect with fellow players, exchange tips, and celebrate every victory together.</p></section>
+  <section class="section">
+    <div class="section-heading"><div><p class="eyebrow">THE PEOPLE BEHIND THE PLAY</p><h2>Community <span>Spotlight</span></h2></div></div>
+    <div class="card-grid three">
+      <article class="profile-card"><div class="avatar avatar-one">⚡</div><h3>Arjun “Blaze”</h3><p class="profile-role">Competitive Player</p><p>Focused on strategy games and team competitions. Always ready for a challenge.</p><div class="tag-list"><span>Strategy</span><span>Team Play</span></div></article>
+      <article class="profile-card"><div class="avatar avatar-two">🌙</div><h3>Mira “Luna”</h3><p class="profile-role">Creative Explorer</p><p>Loves open-world adventures, game photography, and discovering hidden places.</p><div class="tag-list"><span>Adventure</span><span>Creative</span></div></article>
+      <article class="profile-card"><div class="avatar avatar-three">🔥</div><h3>Kavin “Rex”</h3><p class="profile-role">Racing Enthusiast</p><p>Chasing perfect laps, sharing racing tips, and bringing positive energy to every match.</p><div class="tag-list"><span>Racing</span><span>Multiplayer</span></div></article>
+    </div>
+  </section>
+  <section class="section events-section">
+    <div class="section-heading"><div><p class="eyebrow">SAVE THE DATE</p><h2>Community <span>Events</span></h2></div></div>
+    <div class="event-list">
+      <article class="event"><div class="event-date"><strong>18</strong><span>DEC</span></div><div><h3>Friday Friendly Match</h3><p>A relaxed multiplayer session to meet new teammates.</p></div><span class="event-type">COMMUNITY</span></article>
+      <article class="event"><div class="event-date"><strong>22</strong><span>DEC</span></div><div><h3>Strategy Share Night</h3><p>Bring your favourite tips and learn a new tactic.</p></div><span class="event-type">LEARNING</span></article>
+      <article class="event"><div class="event-date"><strong>28</strong><span>DEC</span></div><div><h3>GameZone Mini Tournament</h3><p>A friendly competition focused on fun and sportsmanship.</p></div><span class="event-type">TOURNAMENT</span></article>
+    </div>
+  </section>
+  <section class="section join-section"><div class="join-card"><p class="eyebrow">BUILD YOUR SQUAD</p><h2>Create a <span>Community</span></h2><p>Start a group around your favourite game, invite players and grow your squad. Login is required.</p><form id="create-community-form" class="portal-form"><div class="field"><label for="community-name">Community name</label><input id="community-name" name="name" required minlength="3" maxlength="36" placeholder="e.g. Snake Masters"></div><div class="field"><label for="community-game">Game category</label><select id="community-game" name="game"><option>All Games</option><option>Tic-Tac-Toe</option><option>Snake Rush</option><option>Rock Paper Scissors</option><option>Memory Match</option></select></div><div class="field"><label for="community-description">Description</label><textarea id="community-description" name="description" required minlength="10" maxlength="240" placeholder="What is your community about?"></textarea></div><button class="btn btn-primary" type="submit">Create Community</button><p id="community-create-status" role="status" aria-live="polite"></p></form></div></section>
+  <section class="section"><div class="section-heading"><div><p class="eyebrow">FIND YOUR PEOPLE</p><h2>Community <span>Directory</span></h2></div></div><div id="community-directory" aria-live="polite"></div></section>
+  <section class="section join-section">
+    <div class="join-card">
+      <p class="eyebrow">JOIN THE PLAYER LIST</p><h2>Get in the <span>GameZone loop.</span></h2>
+      <p>Save your player name and favourite game on this device.</p>
+      <form id="community-form" class="community-form">
+        <label for="player-name">Player name</label><input id="player-name" name="playerName" required minlength="2" maxlength="24" placeholder="Enter your player name">
+        <label for="favorite-game">Favourite game</label><select id="favorite-game" name="favoriteGame" required><option value="">Choose a game</option><option>Tic-Tac-Toe</option><option>Snake Rush</option><option>Rock Paper Scissors</option><option>Memory Match</option></select>
+        <button class="btn btn-primary" type="submit">Save Player Profile</button><p id="community-form-status" role="status" aria-live="polite"></p>
+      </form>
+      <div id="saved-player" class="saved-player" hidden></div>
+    </div>
+  </section>
+  <section class="cta-band"><div><p class="eyebrow">YOUR PEOPLE ARE HERE</p><h2>Every legend starts with a team.</h2><p>Join the GameZone community and make your next match count.</p></div><a class="btn btn-primary" href="about.html">Get to Know Us</a></section>
+</main>
+<footer class="footer"><a class="logo" href="index.html"><span class="logo-mark">G</span> GAME<span>ZONE</span></a><p>© <span data-current-year>2026</span> GameZone. Made for the love of gaming.</p><div><a href="games.html">Games</a><a href="news.html">News</a></div></footer>
+</body></html>

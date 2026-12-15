@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Play four free browser games at GameZone: Tic-Tac-Toe, Snake Rush, Rock Paper Scissors and Memory Match. No download or account required.">
+  <title>Play Free Online Mini Games | GameZone Arcade</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/games.js" defer></script>
+
+  <meta name="theme-color" content="#100b1b">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GameZone">
+  <meta property="og:title" content="Play Free Online Mini Games | GameZone Arcade">
+  <meta property="og:description" content="Play four free browser games at GameZone: Tic-Tac-Toe, Snake Rush, Rock Paper Scissors and Memory Match. No download or account required.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Play Free Online Mini Games | GameZone Arcade">
+  <meta name="twitter:description" content="Play four free browser games at GameZone: Tic-Tac-Toe, Snake Rush, Rock Paper Scissors and Memory Match. No download or account required.">
+  <!-- Replace your-domain.com with your real deployed domain before publishing. -->
+  <link rel="canonical" href="https://your-domain.com/games.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <script src="js/portal.js" defer></script>
+  <script src="js/enhancements.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "GameZone", "description": "Play four free browser games at GameZone: Tic-Tac-Toe, Snake Rush, Rock Paper Scissors and Memory Match. No download or account required.", "url": "https://your-domain.com/"}</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <a class="logo" href="index.html"><span class="logo-mark">G</span> GAME<span>ZONE</span></a>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="index.html">Home</a><a class="active" href="games.html">Games</a>
+    <a href="community.html">Community</a><a href="news.html">News</a><a href="about.html">About</a>
+  </nav>
+  <a class="header-button" href="community.html">Join Community ↗</a>
+</header>
+
+<main id="main-content">
+  <section class="page-hero">
+    <p class="eyebrow">READY PLAYER ONE?</p>
+    <h1>THE MINI-GAME <span>ARCADE</span></h1>
+    <p>Choose a game, beat your best score, and challenge your friends. No downloads needed.</p>
+    <a class="btn" href="#arcade">ENTER ARCADE ↓</a>
+  </section>
+
+  <section class="section arcade-intro" id="arcade">
+    <div class="section-heading">
+      <div><p class="eyebrow">FOUR WAYS TO PLAY</p><h2>Choose Your <span>Challenge</span></h2></div>
+      <span class="muted">Free browser games</span>
+    </div>
+    <div class="game-tools" aria-label="Find a game">
+      <label class="sr-only" for="game-search">Search games</label>
+      <input id="game-search" type="search" placeholder="Search games..." autocomplete="off">
+      <label class="sr-only" for="game-filter">Filter games</label>
+      <select id="game-filter"><option value="all">All games</option><option value="strategy">Strategy</option><option value="arcade">Arcade</option><option value="quick">Quick play</option><option value="memory">Memory</option></select>
+      <p id="game-search-status" class="muted" aria-live="polite">Showing all four games.</p>
+    </div>
+    <div class="arcade-tabs" role="navigation" aria-label="Game navigation">
+      <a href="#tic-tac-toe">⭕ Tic-Tac-Toe</a>
+      <a href="#snake">🐍 Snake</a>
+      <a href="#rps">✊ Rock Paper Scissors</a>
+      <a href="#memory">🧠 Memory Match</a>
+    </div>
+  </section>
+
+  <section class="section game-section" id="tic-tac-toe" data-game-card data-category="strategy" data-title="tic tac toe">
+    <div class="game-heading"><div><p class="eyebrow">GAME 01 · TWO PLAYERS</p><h2>Tic-Tac-<span>Toe</span></h2><p class="game-description">Take turns placing X and O. Get three in a row to win.</p></div><span class="game-number">01</span></div>
+    <div class="play-panel tic-panel">
+      <div class="game-status" id="ttt-status" aria-live="polite">X's turn</div>
+      <div class="ttt-board" id="ttt-board" aria-label="Tic-Tac-Toe board">
+        <button class="ttt-cell" data-cell="0" aria-label="Cell 1"></button><button class="ttt-cell" data-cell="1" aria-label="Cell 2"></button><button class="ttt-cell" data-cell="2" aria-label="Cell 3"></button>
+        <button class="ttt-cell" data-cell="3" aria-label="Cell 4"></button><button class="ttt-cell" data-cell="4" aria-label="Cell 5"></button><button class="ttt-cell" data-cell="5" aria-label="Cell 6"></button>
+        <button class="ttt-cell" data-cell="6" aria-label="Cell 7"></button><button class="ttt-cell" data-cell="7" aria-label="Cell 8"></button><button class="ttt-cell" data-cell="8" aria-label="Cell 9"></button>
+      </div>
+      <div class="game-actions"><button class="game-button" id="ttt-reset">New Round ↻</button><span class="score-line" id="ttt-score">X: 0&nbsp; · &nbsp;O: 0&nbsp; · &nbsp;Draws: 0</span></div>
+    </div>
+  </section>
+
+  <section class="section game-section" id="snake" data-game-card data-category="arcade" data-title="snake">
+    <div class="game-heading"><div><p class="eyebrow">GAME 02 · ARCADE CLASSIC</p><h2>Snake <span>Rush</span></h2><p class="game-description">Eat the glowing food, grow longer, and avoid the walls and your tail.</p></div><span class="game-number">02</span></div>
+    <div class="play-panel snake-panel">
+      <div class="snake-topline"><span class="game-status" id="snake-status" aria-live="polite">Press Start to play</span><span class="score-line">Score: <strong id="snake-score">0</strong></span></div>
+      <canvas id="snake-canvas" width="480" height="360" aria-label="Snake game play area"></canvas>
+      <div class="game-actions snake-actions"><button class="game-button" id="snake-start">Start Game ▶</button><button class="game-button secondary" id="snake-pause">Pause</button><button class="game-button secondary" id="snake-restart">Restart ↻</button><span class="key-hint">Use arrow keys or WASD</span></div>
+      <div class="mobile-pad" aria-label="Snake directional controls">
+        <button data-dir="up" aria-label="Move up">▲</button><div><button data-dir="left" aria-label="Move left">◀</button><button data-dir="down" aria-label="Move down">▼</button><button data-dir="right" aria-label="Move right">▶</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section game-section" id="rps" data-game-card data-category="quick" data-title="rps">
+    <div class="game-heading"><div><p class="eyebrow">GAME 03 · PLAYER VS COMPUTER</p><h2>Rock Paper <span>Scissors</span></h2><p class="game-description">Choose your move. Paper beats rock, scissors beat paper, and rock beats scissors.</p></div><span class="game-number">03</span></div>
+    <div class="play-panel rps-panel">
+      <div class="rps-duel"><div class="rps-side"><span class="rps-label">YOU</span><div class="rps-choice" id="rps-player">❔</div></div><div class="versus">VS</div><div class="rps-side"><span class="rps-label">COMPUTER</span><div class="rps-choice" id="rps-computer">❔</div></div></div>
+      <p class="game-status" id="rps-status" aria-live="polite">Choose your move to begin!</p>
+      <div class="rps-buttons"><button class="move-button" data-move="rock"><span>✊</span>Rock</button><button class="move-button" data-move="paper"><span>✋</span>Paper</button><button class="move-button" data-move="scissors"><span>✌️</span>Scissors</button></div>
+      <div class="game-actions"><span class="score-line" id="rps-score">You: 0&nbsp; · &nbsp;Computer: 0&nbsp; · &nbsp;Draws: 0</span><button class="game-button secondary" id="rps-reset">Reset Score ↻</button></div>
+    </div>
+  </section>
+
+  <section class="section game-section" id="memory" data-game-card data-category="memory" data-title="memory">
+    <div class="game-heading"><div><p class="eyebrow">GAME 04 · BRAIN TRAINING</p><h2>Memory <span>Match</span></h2><p class="game-description">Flip two cards at a time. Find all six matching pairs with as few moves as possible.</p></div><span class="game-number">04</span></div>
+    <div class="play-panel memory-panel">
+      <div class="memory-topline"><span class="game-status" id="memory-status" aria-live="polite">Find the matching pairs!</span><span class="score-line">Moves: <strong id="memory-moves">0</strong></span></div>
+      <div class="memory-board" id="memory-board" aria-label="Memory card board">
+        <button class="memory-card" data-card="0" aria-label="Hidden card">?</button><button class="memory-card" data-card="1" aria-label="Hidden card">?</button><button class="memory-card" data-card="2" aria-label="Hidden card">?</button><button class="memory-card" data-card="3" aria-label="Hidden card">?</button>
+        <button class="memory-card" data-card="4" aria-label="Hidden card">?</button><button class="memory-card" data-card="5" aria-label="Hidden card">?</button><button class="memory-card" data-card="6" aria-label="Hidden card">?</button><button class="memory-card" data-card="7" aria-label="Hidden card">?</button>
+        <button class="memory-card" data-card="8" aria-label="Hidden card">?</button><button class="memory-card" data-card="9" aria-label="Hidden card">?</button><button class="memory-card" data-card="10" aria-label="Hidden card">?</button><button class="memory-card" data-card="11" aria-label="Hidden card">?</button>
+      </div>
+      <div class="game-actions"><button class="game-button" id="memory-new">Shuffle & Restart ↻</button><span class="score-line" id="memory-pairs">Pairs found: 0 / 6</span></div>
+    </div>
+  </section>
+
+  <section class="cta-band"><div><p class="eyebrow">KEEP THE GOOD TIMES GOING</p><h2>Play together. <span>Stay legendary.</span></h2><p>Explore the GameZone community and meet fellow players.</p></div><a class="btn" href="community.html">Visit Community ↗</a></section>
+</main>
+<footer class="footer"><a class="logo" href="index.html"><span class="logo-mark">G</span> GAME<span>ZONE</span></a><p>© <span data-current-year>2026</span> GameZone. Made for the love of gaming.</p><div><a href="news.html">News</a><a href="about.html">About</a></div></footer>
+</body>
+</html>

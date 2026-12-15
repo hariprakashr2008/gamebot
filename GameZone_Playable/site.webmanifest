@@ -1,0 +1,9 @@
+{
+  "name": "GameZone",
+  "short_name": "GameZone",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#100b1b",
+  "theme_color": "#100b1b",
+  "icons": []
+}

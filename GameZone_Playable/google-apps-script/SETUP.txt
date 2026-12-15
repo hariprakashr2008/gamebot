@@ -1,0 +1,26 @@
+GAMEZONE GOOGLE SHEETS BACKEND SETUP
+====================================
+This adds real shared storage for player registration, account roles and leaderboard scores.
+
+1. Create a Google Sheet (or use script-created one).
+2. Open https://script.google.com/ and create a new Apps Script project.
+3. Copy Code.gs from this folder into the Apps Script editor.
+4. Run setupGameZone() once and approve permissions. It creates Users and Scores tabs and logs the spreadsheet URL. Keep the sheet private.
+5. Edit createFirstAdmin(): replace admin@yourdomain.com and CHANGE_THIS_TO_A_LONG_UNIQUE_PASSWORD with your chosen admin email and a unique password (10+ characters). Run createFirstAdmin() once. Do not share the admin password or spreadsheet with players.
+6. Deploy > New deployment > Web app. Execute as: Me. Who has access: Anyone. Deploy and copy the Web App URL ending in /exec.
+7. Open GameZone_Playable/js/backend-config.js and set window.GAMEZONE_API_URL to that URL, keeping the quotes.
+8. Host the complete GameZone_Playable folder on HTTPS (or use localhost for testing). Open account.html, register a player, then log in as Player. Use the admin email/password and select Administrator for admin login.
+9. Play games while logged in. Scores are appended to the Scores tab and leaderboard.html reads the shared scores.
+
+SHEET TABS
+- Users: id, name, email, salt, passwordHash, role, createdAt, status
+- Scores: id, userId, player, game, score, date
+
+SECURITY NOTES
+- Public registration always creates role=player. It cannot create administrators.
+- Admin is provisioned manually by the sheet owner with createFirstAdmin(). Admin actions require a server-issued session token and are checked in Apps Script.
+- Passwords are salted and hashed server-side; plaintext passwords are never written to the Sheet.
+- Do not make the spreadsheet public. Only the Apps Script web app should access it.
+- Apps Script web apps have quotas and are suitable for a college/demo project, not high-traffic competitive gaming. For production, add rate limiting, score validation on the server, stronger authentication and abuse protection. Game scores submitted by browser are not cheat-proof.
+- The web app deployment URL must be reachable from your hosting origin. If the browser reports a CORS/network error, redeploy the Apps Script web app and test from the deployed HTTPS site. Do not disable browser security.
+- This version syncs player registration, login, score submissions and leaderboard to Sheets. Community creation remains browser-local unless separately extended with community API endpoints.
